@@ -107,8 +107,8 @@ The following indicators can be used to evaluate whether Rewood meets its users'
 
 The project work and supporting materials are available through the following links:
 
-- **Project Documentation – Google Drive**  
-  [View Project Folder](https://drive.google.com/drive/folders/1wsyIq_OjLZmGroXgyQFQQOD0icFeNrGN?usp=sharing)
+- **REWOOD Mockup – Google Drive**  
+  [View REWOOD Mockup](https://drive.google.com/drive/u/1/folders/1wsyIq_OjLZmGroXgyQFQQOD0icFeNrGN)
 
 - **REWOOD UX Research – Miro Board**  
   [View UX Research Board](https://miro.com/app/board/uXjVEY-WeLI=/?share_link_id=823140023193)
