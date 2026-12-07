@@ -45,8 +45,6 @@ Mohamed Abokammar
 
 ## Project Files 🔗
 - [GOOGLE DRIVE LINK](https://drive.google.com/drive/folders/1wsyIq_OjLZmGroXgyQFQQOD0icFeNrGN?usp=sharing)
-[- ux/pdf
-](https://drive.google.com/drive/u/0/folders/1wsyIq_OjLZmGroXgyQFQQOD0icFeNrGN)
 - [REWOOD MOCKUP](https://drive.google.com/drive/u/1/folders/1wsyIq_OjLZmGroXgyQFQQOD0icFeNrGN)
 - [MIRO LINK — UX RESEARCH](https://miro.com/app/board/uXjVEY-WeLI=/?share_link_id=823140023193)
 - [REWOOD UX PRESENTATION](https://drive.google.com/file/d/1GHVB6hKupTE3qvBDIFNdjBEhDNHEpoxy/view?usp=drive_link)
