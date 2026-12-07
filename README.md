@@ -49,6 +49,5 @@ Mohamed Abokammar
 - [MIRO LINK — UX RESEARCH](https://miro.com/app/board/uXjVEY-WeLI=/?share_link_id=823140023193)
 - [REWOOD UX PRESENTATION](https://drive.google.com/file/d/1GHVB6hKupTE3qvBDIFNdjBEhDNHEpoxy/view?usp=drive_link)
 - [FIGMA LINK](https://www.figma.com/design/I1tSsrDdnLd8kGeJDNoTao/Rewood-give-the-wood-second-life?node-id=0-1&t=Zhntdzn7ZLIzW1iU-1)
-- 
-[- ux/case study pdf 
+- [- ux/case study pdf 
 ](https://drive.google.com/file/d/1j9GQKSAg5ANP1OZFboWNuJOk62sdQxX7/view?usp=drive_link)
